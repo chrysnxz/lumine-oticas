@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nome": "Solar Rio",
+        "categoria": "Óculos de sol",
+        "preco": 189.9,
+        "estoque": 10,
+        "descricao": "Óculos de sol preto com design moderno."
+    },
+    {
+        "id": 2,
+        "nome": "Classic Black",
+        "categoria": "Óculos de grau",
+        "preco": 249.9,
+        "estoque": 7,
+        "descricao": "Armação preta clássica e sofisticada."
+    },
+    {
+        "id": 3,
+        "nome": "Vision Clear",
+        "categoria": "Óculos de grau",
+        "preco": 219.9,
+        "estoque": 11,
+        "descricao": "Armação transparente com estilo minimalista."
+    },
+    {
+        "id": 4,
+        "nome": "Case Premium",
+        "categoria": "Acessórios",
+        "preco": 39.9,
+        "estoque": 20,
+        "descricao": "Estojo rígido para proteger seus óculos."
+    },
+    {
+        "id": 5,
+        "nome": "Flanela Premium",
+        "categoria": "Acessórios",
+        "preco": 14.9,
+        "estoque": 30,
+        "descricao": "Flanela de microfibra para limpeza das lentes."
+    },
+    {
+        "id": 6,
+        "nome": "Golden Chain",
+        "categoria": "Acessórios",
+        "preco": 34.9,
+        "estoque": 12,
+        "descricao": "Corrente dourada decorativa para óculos."
+    }
+]

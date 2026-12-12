@@ -1,0 +1,20 @@
+[
+    {
+        "numero": 1,
+        "data": "11/12/2026 21:15",
+        "itens": [
+            {
+                "produto": "Classic Black",
+                "quantidade": 1,
+                "preco_unitario": 249.9
+            },
+            {
+                "produto": "Vision Clear",
+                "quantidade": 1,
+                "preco_unitario": 219.9
+            }
+        ],
+        "total": 469.8,
+        "status": "Recebido"
+    }
+]
